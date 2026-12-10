@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/compoundsimulator.tsx","./src/components/evolutionchart.tsx","./src/components/evolutiontable.tsx","./src/components/fixedincomecomparator.tsx","./src/lib/finance.test.ts","./src/lib/finance.ts","./src/lib/formatters.ts"],"version":"5.9.3"}
