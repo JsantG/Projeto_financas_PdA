@@ -3,6 +3,11 @@ import { db } from './database.js';
 
 export const router = Router();
 
+// Verificar status da API
+router.get('/health', (_req, res) => {
+  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+});
+
 // Listar todas as simulações salvas
 router.get('/simulations', (_req, res) => {
   const rows = db
