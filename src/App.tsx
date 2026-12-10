@@ -7,16 +7,15 @@ type ActiveTab = 'compound' | 'fixed-income';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<ActiveTab>('compound');
-  const [isDark, setIsDark] = useState(false);
+  const [isDark, setIsDark] = useState(() => {
+  return localStorage.getItem('theme') === 'dark';
+});
 
-  useEffect(() => {
-    const root = document.documentElement;
-    if (isDark) {
-      root.classList.add('dark');
-    } else {
-      root.classList.remove('dark');
-    }
-  }, [isDark]);
+ useEffect(() => {
+  const root = document.documentElement;
+  root.classList.toggle('dark', isDark);
+  localStorage.setItem('theme', isDark ? 'dark' : 'light');
+}, [isDark]);
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 transition-colors dark:bg-slate-950 dark:text-slate-100">
