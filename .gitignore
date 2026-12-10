@@ -1,0 +1,25 @@
+# Dependências
+node_modules/
+
+# Builds
+dist/
+dist-server/
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Banco de dados local SQLite e temporários
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+sever/data/*.db
+*.sqlite
+*.sqlite3
+*.tsbuildinfo
+
+# Logs e sistema
+npm-debug.log*
+.DS_Store
+coverage/
